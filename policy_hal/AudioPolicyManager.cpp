@@ -103,6 +103,16 @@ extern "C" void destroyAudioPolicyManager(AudioPolicyInterface *interface)
      delete interface;
 }
 
+status_t AudioPolicyManagerCustom::setDeviceConnectionState(audio_devices_t device,
+                                                      audio_policy_dev_state_t state,
+                                                      const char *device_address,
+                                                      const char *device_name)
+{
+    status_t status = setDeviceConnectionStateInt(device, state, device_address, device_name);
+    nextAudioPortGeneration();
+    return status;
+}
+
 status_t AudioPolicyManagerCustom::setDeviceConnectionStateInt(audio_devices_t device,
                                                          audio_policy_dev_state_t state,
                                                          const char *device_address,
