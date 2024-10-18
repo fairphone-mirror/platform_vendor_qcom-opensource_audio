@@ -16,11 +16,11 @@ MM_AUDIO += libaudioprocessing
 MM_AUDIO += libaudiopolicymanagerdefault
 MM_AUDIO += libaudiopolicyenginedefault
 
-MM_AUDIO += mixerops_objdump
-MM_AUDIO += test-mixer
-MM_AUDIO += test-resampler
-MM_AUDIO += mixerops_benchmark
-MM_AUDIO += resampler_tests
+MM_AUDIO_DBG += mixerops_objdump
+MM_AUDIO_DBG += test-mixer
+MM_AUDIO_DBG += test-resampler
+MM_AUDIO_DBG += mixerops_benchmark
+MM_AUDIO_DBG += resampler_tests
 
 # AIDL AHAL VENDOR EXTENSION
 MM_AUDIO += libaudiohalvendorextn
