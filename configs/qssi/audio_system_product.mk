@@ -16,6 +16,8 @@ MM_AUDIO += libaudioprocessing
 MM_AUDIO += libaudiopolicymanagerdefault
 MM_AUDIO += libaudiopolicyenginedefault
 
+MM_AUDIO += autoeffects
+MM_AUDIO += autoeffects.xml
 MM_AUDIO_DBG += mixerops_objdump
 MM_AUDIO_DBG += test-mixer
 MM_AUDIO_DBG += test-resampler
